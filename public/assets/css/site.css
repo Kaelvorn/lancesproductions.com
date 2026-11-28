@@ -527,7 +527,7 @@ body.menu-ouvert{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.lanc-rec::before{animation:none}}
 @media (max-width:600px){.briques,.niv3-grille{grid-template-columns:minmax(0,1fr)}.brique h3{font-size:1.6rem}}
 /* Téléphone et tablette : la demande en cours reste collée en haut pendant qu'on parcourt
-   les briques et les trois niveaux (comme la table de montage de la méthode), puis s'efface
+   les briques (comme la table de montage de la méthode), puis s'efface
    quand le cadre « Votre demande » arrive. Ordinateur : rien, le cadre est déjà en vue.
    Les clips (.dm-pistes) servent aussi à l'étape 1 du cadre, sur tous les écrans. */
 .briques-zone{display:grid;gap:clamp(26px,3.4vw,44px)}
